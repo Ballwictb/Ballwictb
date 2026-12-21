@@ -8,10 +8,15 @@
 <a href="https://privacidad.me/@ballwictb" target="_blank">
         <img src="https://github-widgetbox.vercel.app/api/profile?username=Ballwictb&data=followers,repositories,stars,commits&theme=light" alt="GitHub WidgetBox" width="90%" height="0%">
     </a>
-
+<br>
+<a href="https://open-vsx.org/namespace/Ballwictb" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Open_VSX-8A2BE2?style=for-the-badge" alt="Open VSX">
+</a>
+<br>
 <a href="https://www.credly.com/badges/9fbb2255-ae11-42e1-b2bd-c333e0312f86/public_url" target="_blank">
         <img src="https://github.com/Ballwictb/Ballwictb/blob/main/img/open-vsx-individual-sponsor.png" alt="sponsor open-vsx" width="30%" height="0%">
 </a>
+
 </div>
 
 ![](https://visitcount.itsvg.in/api?id=ballwictb&label=Profile%20Views&color=12&pretty=true)
