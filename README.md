@@ -27,7 +27,7 @@
 !-->
 <div align="center">
 
-[![My withball](https://with.ballwictb.dev/api/card/Ballwictb.svg)](https://with.ballwictb.dev/)
+[![My withball](https://with.ballwictb.dev/api/card/Ballwictb.svg?style=transparent)](https://with.ballwictb.dev/)
   <!-- 
 <img  src="./loading.gif" width="400">
 !--> 
